@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261130-173959-oyhw",
+      "title": "Prosecute",
+      "commanders": [
+        "Prosecute"
+      ],
+      "guild": {
+        "id": "27C80D08-F60E-F111-BB16-027555657585",
+        "name": "Nap Before Raid",
+        "tag": "ZzZz"
+      },
+      "dateStart": "2026-12-01T01:39:59.000Z",
+      "dateEnd": "2026-12-01T02:23:29.204Z",
+      "dateLabel": "11/30/2026, 5:39:59 PM - 11/30/2026, 6:23:29 PM",
+      "url": "https://tiltedhealer.github.io/SELogs/?report=20261130-173959-oyhw",
+      "publishedBy": "tiltedhealer",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 53,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 18,
+        "avgEnemySize": 38
+      }
+    },
+    {
       "id": "20261128-181128-klw5",
       "title": "Prosecute",
       "commanders": [
