@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261201-174314-t5ex",
+      "title": "Prosecute",
+      "commanders": [
+        "Prosecute"
+      ],
+      "guild": {
+        "id": "9AD8EC40-B2E7-F111-BB22-12396678E461",
+        "name": "Drágon Fight Club",
+        "tag": "dfc"
+      },
+      "dateStart": "2026-12-02T01:43:14.000Z",
+      "dateEnd": "2026-12-02T02:13:00.334Z",
+      "dateLabel": "12/1/2026, 5:43:14 PM - 12/1/2026, 6:13:00 PM",
+      "url": "https://tiltedhealer.github.io/SELogs/?report=20261201-174314-t5ex",
+      "publishedBy": "tiltedhealer",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 20,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 18,
+        "avgEnemySize": 19
+      }
+    },
+    {
       "id": "20261201-174314-dzah",
       "title": "Prosecute",
       "commanders": [
