@@ -5,9 +5,38 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.25.0"
+    "version": "3.35.0"
   },
   "entries": [
+    {
+      "id": "20261206-181123-e8s7",
+      "title": "Prosecute",
+      "commanders": [
+        "Prosecute"
+      ],
+      "guild": {
+        "id": "27C80D08-F60E-F111-BB16-027555657585",
+        "name": "Nap Before Raid",
+        "tag": "ZzZz"
+      },
+      "dateStart": "2026-12-07T02:11:23.000Z",
+      "dateEnd": "2026-12-07T02:58:40.943Z",
+      "dateLabel": "12/6/2026, 6:11:23 PM - 12/6/2026, 6:58:40 PM",
+      "url": "https://tiltedhealer.github.io/SELogs/?report=20261206-181123-e8s7",
+      "publishedBy": "tiltedhealer",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 28,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 17,
+        "avgEnemySize": 40
+      }
+    },
     {
       "id": "20261205-174850-em91",
       "title": "Prosecute",
