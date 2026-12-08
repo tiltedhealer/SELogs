@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261207-175635-7x1l",
+      "title": "Prosecute",
+      "commanders": [
+        "Prosecute"
+      ],
+      "guild": {
+        "id": "44843108-ECC8-4279-B2EA-9B9C6528E092",
+        "name": "Side Effect",
+        "tag": "SE"
+      },
+      "dateStart": "2026-12-08T01:56:35.000Z",
+      "dateEnd": "2026-12-08T03:00:10.950Z",
+      "dateLabel": "12/7/2026, 5:56:35 PM - 12/7/2026, 7:00:10 PM",
+      "url": "https://tiltedhealer.github.io/SELogs/?report=20261207-175635-7x1l",
+      "publishedBy": "tiltedhealer",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 43,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 20,
+        "avgEnemySize": 26
+      }
+    },
+    {
       "id": "20261206-181123-e8s7",
       "title": "Prosecute",
       "commanders": [
