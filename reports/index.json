@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20270101-180724-21gf",
+      "title": "Prosecute",
+      "commanders": [
+        "Prosecute"
+      ],
+      "guild": {
+        "id": "27C80D08-F60E-F111-BB16-027555657585",
+        "name": "Nap Before Raid",
+        "tag": "ZzZz"
+      },
+      "dateStart": "2027-01-02T02:07:24.000Z",
+      "dateEnd": "2027-01-02T02:35:06.515Z",
+      "dateLabel": "1/1/2027, 6:07:24 PM - 1/1/2027, 6:35:06 PM",
+      "url": "https://tiltedhealer.github.io/SELogs/?report=20270101-180724-21gf",
+      "publishedBy": "tiltedhealer",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 46,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 27,
+        "avgEnemySize": 41
+      }
+    },
+    {
       "id": "20261226-174354-lzo6",
       "title": "Prosecute",
       "commanders": [
